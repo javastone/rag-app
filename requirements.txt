@@ -1,0 +1,13 @@
+requests
+fastapi
+uvicorn
+sqlalchemy
+openai
+pydantic
+docling
+psycopg2-binary
+pgvector
+openpyxl
+python-multipart
+rank-bm25
+sentence-transformers
